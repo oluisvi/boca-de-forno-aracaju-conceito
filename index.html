@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1e8d7">
+  <meta name="description" content="Explore o cardápio da Boca de Forno Café em Aracaju: cafés, sanduíches, cuscuz, salgados e doces.">
+  <meta property="og:title" content="Boca de Forno Café — cardápio">
+  <meta property="og:description" content="Um cardápio fácil de explorar, do café ao último pedaço.">
+  <meta property="og:image" content="assets/hero-cafe.webp">
+  <title>Boca de Forno Café — Aracaju</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="menu-data.js"></script>
+  <script defer src="app.js"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Boca de Forno Café","telephone":"+55 79 99680-1400","address":{"@type":"PostalAddress","streetAddress":"Galeria Aracaju Boulevard, Loja 14, Rua José Carvalho Pinto, Jardins","addressLocality":"Aracaju","addressRegion":"SE","addressCountry":"BR"},"sameAs":["https://www.instagram.com/bocadefornocafe/"]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#cardapio">Pular para o cardápio</a>
+  <div class="topline"><span>ARACAJU · SERGIPE</span><span>CAFÉ, FORNO E BOAS PAUSAS</span><a href="https://www.instagram.com/bocadefornocafe/" target="_blank" rel="noreferrer">@bocadefornocafe ↗</a></div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Boca de Forno Café, início"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">Boca <i>de</i> Forno<small>CAFÉ · ARACAJU</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Navegação principal"><a href="#cardapio">Cardápio</a><a href="#sobre">Nossa pausa</a><a href="#visite">Como chegar</a><a class="nav-contact" href="https://wa.me/5579996801400" target="_blank" rel="noreferrer">Falar com a equipe <span>↗</span></a></nav>
+  </header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> UM CONVITE A SENTAR À MESA</p>
+        <h1>Seu momento<br>tem <em>gosto de forno.</em></h1>
+        <p class="hero-intro">Café especial, sanduíches, quitutes e doces. Um cardápio para encontrar o que combina com a sua pausa, sem precisar procurar página por página.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#cardapio">Explorar o cardápio <b aria-hidden="true">↓</b></a><a class="quiet-link" href="#visite">Encontrar a loja <b aria-hidden="true">↗</b></a></div>
+        <div class="hero-signature"><span class="seal" aria-hidden="true">✳</span><span><b>CAFÉ · BRUNCH · FORNO</b><small>Uma escolha de cada vez.</small></span></div>
+      </div>
+      <div class="hero-image-wrap"><img class="hero-image" src="assets/hero-cafe.webp" alt="Xícara de café fumegante sobre grãos de café" fetchpriority="high"><div class="hero-image-label"><span>01 / BOCA DE FORNO</span><b>Seu café começa por aqui.</b></div><span class="hero-orbit" aria-hidden="true">CAFÉ COM TEMPO · CAFÉ COM TEMPO ·</span></div>
+      <div class="hero-bottom"><span>GALERIA ARACAJU BOULEVARD · LOJA 14</span><a href="#cardapio">DESCER PARA DESCOBRIR ↓</a></div>
+    </section>
+
+    <section class="intro-band" id="sobre"><span class="band-label">A MESA</span><p>Do primeiro <em>expresso</em> ao último pedaço: encontre as opções da Boca de Forno em um só lugar.</p><span class="band-spark" aria-hidden="true">✳</span></section>
+
+    <section class="highlights" aria-label="Destaques do cardápio">
+      <article class="highlight highlight-coffee"><div class="highlight-photo"><img src="assets/cafe-gelado.webp" alt="Café gelado do cardápio Boca de Forno" loading="lazy"></div><div class="highlight-copy"><span>01 · CAFÉS</span><h2>Um gole<br>e o dia muda.</h2><p>Expresso, cappuccino e métodos para apreciar sem pressa.</p><a href="#cardapio" data-open-category="Cafés">Ver cafés <b>↗</b></a></div></article>
+      <article class="highlight highlight-bakery"><div class="highlight-photo"><img src="assets/sanduiche-frango.webp" alt="Sanduíche em baguete do cardápio" loading="lazy"></div><div class="highlight-copy"><span>02 · FEITOS PARA A FOME</span><h2>Um carinho<br>entre pães.</h2><p>Sanduíches, cuscuz, omeletes e fornadas salgadas.</p><a href="#cardapio" data-open-category="Sanduíches">Encontrar algo salgado <b>↗</b></a></div></article>
+      <article class="highlight highlight-sweet"><div class="highlight-photo"><img src="assets/brownie.webp" alt="Brownie com sorvete conforme a foto do cardápio" loading="lazy"></div><div class="highlight-copy"><span>03 · DOCES</span><h2>Deixa um<br>espaço para a sobremesa.</h2><p>Tortas, brownie e sobremesas geladas.</p><a href="#cardapio" data-open-category="Doces">Ver doces <b>↗</b></a></div></article>
+    </section>
+
+    <section id="cardapio" class="menu-section">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> ESCOLHA SEU CAMINHO</p><h2>O cardápio,<br><em>por inteiro.</em></h2></div><p class="section-aside">Busque um item pelo nome ou navegue pelas categorias. Selecione o que chamou sua atenção e envie a lista para conversar com a equipe.</p></div>
+      <div class="menu-tools"><label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar prato, bebida ou ingrediente" autocomplete="off" aria-label="Buscar no cardápio"><kbd>/</kbd></label><div id="categories" class="category-scroller" role="group" aria-label="Filtrar itens por categoria"></div></div>
+      <div class="results-line"><p id="result-count" aria-live="polite"></p><button id="clear-filter" class="clear-filter" type="button" hidden>Limpar busca ×</button></div>
+      <div id="menu-grid" class="menu-grid"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><p>Não encontramos esse item. Tente outro termo ou veja o cardápio todo.</p><button id="empty-reset" type="button">Mostrar tudo</button></div>
+      <p class="menu-note"><span aria-hidden="true">i</span> Itens e preços transcritos do cardápio enviado pela equipe. Sabores e disponibilidade podem mudar; confirme antes de pedir.</p>
+    </section>
+
+    <section class="photo-story" aria-label="Um pouco do cardápio">
+      <div class="story-copy"><p class="eyebrow"><span></span> UM POUCO DE CADA MOMENTO</p><h2>Da mesa do café<br>à <em>pausa da tarde.</em></h2><p>Um lugar para escolher com calma — e chegar à conversa já sabendo o que quer conhecer.</p><a class="text-arrow" href="#cardapio">Voltar ao cardápio <b>↗</b></a></div>
+      <figure class="story-image story-image-one"><img src="assets/sanduiche-cupim.webp" alt="Baguete do cardápio Boca de Forno" loading="lazy"><figcaption>FEITO PARA COMPARTILHAR O MOMENTO</figcaption></figure>
+      <figure class="story-image story-image-two"><img src="assets/smoothie.webp" alt="Sobremesa gelada do cardápio" loading="lazy"><figcaption>UMA DOCE PAUSA</figcaption></figure>
+      <span class="story-stamp" aria-hidden="true">BOM<br>APETITE<br>✳</span>
+    </section>
+
+    <section id="visite" class="visit-section">
+      <div class="visit-copy"><p class="eyebrow"><span></span> ENCONTRE A BOCA DE FORNO</p><h2>Na cidade,<br><em>perto do seu caminho.</em></h2><p class="address">Galeria Aracaju Boulevard, Loja 14<br>Rua José Carvalho Pinto, Jardins<br>Aracaju · Sergipe</p><p class="visit-note">O endereço está conforme o cardápio enviado. Confirme o horário de funcionamento diretamente com a equipe antes de sair.</p><div class="visit-actions"><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Galeria+Aracaju+Boulevard+Loja+14+Rua+Jos%C3%A9+Carvalho+Pinto+Aracaju+SE" target="_blank" rel="noreferrer">Abrir rota no Maps <b>↗</b></a><a class="quiet-link" href="https://wa.me/5579996801400" target="_blank" rel="noreferrer">Conversar no WhatsApp <b>↗</b></a></div><div class="social-note"><span class="social-icon">◎</span><span><b>Mais da Boca de Forno</b><a href="https://www.instagram.com/bocadefornocafe/" target="_blank" rel="noreferrer">Instagram · @bocadefornocafe ↗</a></span></div></div>
+      <div class="map-panel"><iframe title="Mapa da Galeria Aracaju Boulevard em Aracaju" src="https://maps.google.com/maps?q=Galeria%20Aracaju%20Boulevard%20Loja%2014%20Rua%20Jos%C3%A9%20Carvalho%20Pinto%20Aracaju%20SE&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a class="map-card" href="https://www.google.com/maps/search/?api=1&query=Galeria+Aracaju+Boulevard+Loja+14+Rua+Jos%C3%A9+Carvalho+Pinto+Aracaju+SE" target="_blank" rel="noreferrer"><span>BOCA DE FORNO · ARACAJU</span><b>Galeria Aracaju Boulevard</b><small>LOJA 14 · ABRIR MAPS ↗</small></a></div>
+    </section>
+    <section class="closing"><div class="closing-top"><span>CAFÉ · FORNO · ARACAJU</span><span>BOCA DE FORNO</span></div><p class="eyebrow"><span></span> ESCOLHA O QUE TE CHAMOU</p><h2>Seu próximo<br><em>favorito espera.</em></h2><a class="button button-light" href="#cardapio">Encontrar no cardápio <b>↓</b></a><span class="closing-symbol" aria-hidden="true">B</span></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">Boca <i>de</i> Forno<small>CAFÉ · ARACAJU</small></span></a><p>Prévia conceitual baseada no cardápio enviado pela equipe. Confirmar preços, disponibilidade, fotos e dados da loja antes de publicar a versão final.</p><a href="https://www.instagram.com/bocadefornocafe/" target="_blank" rel="noreferrer">Instagram ↗</a><span>ARACAJU · SE</span></footer>
+
+  <div class="basket-dock" id="basket-dock" hidden><button type="button" id="open-basket"><span><b id="basket-count">0</b> itens selecionados</span><strong>Ver seleção <i>↗</i></strong></button></div>
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <aside class="basket-sheet" id="basket-sheet" aria-labelledby="basket-title" aria-modal="true" role="dialog" hidden>
+    <div class="sheet-grip" aria-hidden="true"></div><div class="sheet-head"><div><p class="eyebrow"><span></span> SUA ESCOLHA</p><h2 id="basket-title">Uma lista para conversar.</h2></div><button class="sheet-close" type="button" id="close-basket" aria-label="Fechar seleção">×</button></div>
+    <p class="sheet-description">Selecione itens e quantidades. A mensagem abre no WhatsApp da loja para confirmar disponibilidade e finalizar diretamente com a equipe.</p>
+    <div class="basket-items" id="basket-items"></div>
+    <div class="sheet-actions"><a class="button button-dark" id="send-basket" href="https://wa.me/5579996801400" target="_blank" rel="noreferrer">Consultar seleção no WhatsApp <b>↗</b></a><button id="clear-basket" class="clear-basket" type="button">Limpar seleção</button></div>
+  </aside>
+  <div class="mobile-bar"><a href="#cardapio">Explorar cardápio <b>↓</b></a><button type="button" id="mobile-basket" aria-label="Abrir seleção">Sacola <span id="mobile-count">0</span></button></div>
+</body>
+</html>
